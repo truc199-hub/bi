@@ -1,2 +1,3 @@
-# bi
-learning bi
+# Power BI
+module 1: data cleaning
+
